@@ -1,1 +1,1 @@
-Welcome to the g7_red wiki!
+Welcome to the "Blodige roboter" wiki!
