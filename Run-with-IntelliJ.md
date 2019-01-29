@@ -2,4 +2,4 @@
 2. Add new `Applications` configuration
 3. set `working directory` to `g7_red/assets`
 4. set `Main Class` to `no.uib.inf112.desktop.Main`
-5. press ok
+5. press `ok`
