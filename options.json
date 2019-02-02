@@ -9,9 +9,10 @@
       "Home.md"
     ],
     "order": [
-      "Run-with-IntelliJ.md",
-      "TiledMap.md",
-      "Workflow.md"
+      "Workflow.md",
+      "Specification_TiledMap.md",
+      "Meeting-notes_02-02-2019.md",
+      "Other_Run-with-IntelliJ.md"
     ]
   },
   "separator": "_",
