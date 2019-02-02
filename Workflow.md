@@ -1,5 +1,5 @@
 # Pull request
-Every change to the code is to be added as a pull request with at least one reviewer. Pull request should be attached to already existing issues.
+Every change to the code is to be added as a pull request with at least one reviewer. Pull request should be attached to already existing issues. When merging after a review, select the top most option.
 
 ## Branch name
 
