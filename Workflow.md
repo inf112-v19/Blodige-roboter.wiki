@@ -8,14 +8,14 @@ Each branch that is related to one or several issue(s) should have the following
 For example a fictitious issue number 23 with the title "kill ze bugs" has the branc name `23-kill-ze-bugs`. 
 
 # Issues
-Issues are in a hierarchy. An issue thats in progress should have: 1 utvikler and 1 tester.
+There exist two issue template, one standard and one for bug reports. They only exist for guidance. Issues are in a hierarchy. An issue thats in progress should have: 1 utvikler and 1 tester.
 Issue hierachy:
  - Epic
     - Feature
         - User story
             - Task
 
-An feature may not have any subissues. Subissues are only added when appropiate, this is to avoid to much bureaucracy. 
+An feature may not have any subissues. Subissues are only added when appropiate, this is to avoid to much bureaucracy. Only issues with feature tag should be in an iteration/milestone.
 
 # Commits
 Commits should be descriptive and code changes should be committed with other relevant changes. Formatting and refactoring changes should be kept as their own commits.
