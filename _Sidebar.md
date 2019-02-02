@@ -1,6 +1,6 @@
   * [Workflow](./Workflow)
   * Meeting notes
-    * [02 02 2019](./Meeting notes_02-02-2019)
+    * [02 02 2019](./Meeting-notes_02-02-2019)
   * Other
     * [Run with IntelliJ](./Other_Run-with-IntelliJ)
   * Specification
