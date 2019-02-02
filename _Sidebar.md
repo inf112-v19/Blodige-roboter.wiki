@@ -1,4 +1,3 @@
-  * [Home](./Home)
   * [Run with IntelliJ](./Run-with-IntelliJ)
   * [TiledMap](./TiledMap)
   * [Workflow](./Workflow)

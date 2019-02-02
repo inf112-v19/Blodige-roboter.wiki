@@ -5,9 +5,10 @@
     "category-1": "{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [],
+    "exclude": [
+      "Home.md"
+    ],
     "order": [
-      "Home.md",
       "Run-with-IntelliJ.md",
       "TiledMap.md",
       "Workflow.md"
