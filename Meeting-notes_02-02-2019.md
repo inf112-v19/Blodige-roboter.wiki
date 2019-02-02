@@ -12,7 +12,7 @@ Referat
 - Kanskje prøve det: http://www.yeoldewebsiteknight.co.uk/roborally/tutorial.html
     - Kristian sjekker lisens
 - Styrebrettet for motstanderne skal se annerledes ut enn for den spilleren som spiller
-![Simple illustration of user interface](/02-02-2019.jpg)
+![Simple illustration of user interface](02-02-2019.jpg)
 - Elg lager styrebrett, kristian lager issue
 - Bestemming av pom se [commit e8c6421](https://github.com/inf112-v19/Blodige-roboter/commit/e8c64216e31346968e0753143f2baf1dbe93d692)
 - Daniel vil ha mer å gjøre
