@@ -1,6 +1,7 @@
   * [Workflow](./Workflow)
   * Specification
     * [TiledMap](./Specification_TiledMap)
+    * [Assets Folder Structure](./Specification_Assets-Folder-Structure)
   * Meeting notes
     * [02 02 2019](./Meeting-notes_02-02-2019)
   * Other
