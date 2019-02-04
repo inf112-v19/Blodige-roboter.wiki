@@ -18,7 +18,7 @@ assets--\
 
 ## Maps
 
-For detailed map information see wiki page on maps
+For detailed map information see [wiki page on maps](https://github.com/inf112-v19/Blodige-roboter/wiki/Specification_TiledMap)
 
 ## Art
 
