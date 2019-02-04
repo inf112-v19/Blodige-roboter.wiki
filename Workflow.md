@@ -10,8 +10,10 @@ For example a fictitious issue number 23 with the title "kill ze bugs" has the b
 # Issues
 There exist two issue template, one standard and one for bug reports. They only exist for guidance. An issue thats in progress should have: 1 utvikler and 1 tester.
 
+
 # Commits
 Commits should be descriptive and code changes should be committed with other relevant changes. Formatting and refactoring changes should be kept as their own commits.
+Only issues that have a feature-tag or an epic-tag (or is a demanding bug) should be added to iterations, this is to not give a false perspective of how finished we are with the iteration.
 
 # Codestyle
 Follow intellij formatting standard.
