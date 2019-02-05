@@ -1,3 +1,10 @@
+## Layers
+
+| name| type|purpose|
+|:---:|:---:|:---:| 
+| board | TiledMapTileLayer | Displays all tiles on the board |
+| entities | TiledMapTileLayer | Displays all entites above, for now lazers and Robots |
+
 ## Properties
 
 |property|type|default|purpose|
