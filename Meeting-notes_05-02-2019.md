@@ -1,5 +1,7 @@
 
-# Agenda
+# Meeting notes
+05.02.2019 Konferanserom B vilvite
+Deltakere: Daniel, Rikke, Rune, Elg og Kristian
 - Hvordan ligger folk ann
     - Elg
       - Har gjort det han skulle gjøre
