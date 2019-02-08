@@ -1,4 +1,11 @@
 # Agenda
 
-07.02.2019
-Et uformelt møte hvor tanken er at vi skal utvikle i felleskap.
+12.02.2019
+- Neste iterasjon
+- Retroperspektiv for innlevering oblig 2
+- wannabe "standup"
+ - Daniel
+ - Rikke
+ - Elg
+ - Rune
+ - Kristian
