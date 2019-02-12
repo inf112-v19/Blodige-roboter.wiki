@@ -3,10 +3,30 @@
 12.02.2019
 - wannabe "standup"
  - Daniel
+   - Reviewet ting
  - Rikke
+   - Skrevet litt på oblig2
+   - Laget interfaces
+     - Prøvde å lage powerkort
+     - Cards - Powercards/Movementcards
  - Elg
+   - Laget ui, mer utseende enn sluttprodukt
+  -  Utseende på styrebrett og kort trengs
  - Rune
+   - POC UI
  - Kristian
+   - "gameloop"
+   - Leverte oblig
+ - Testing
+   - Et manuelt dokument skal ligge i root som beskriver manuelle tester
+ - Retroperspektiv for innlevering oblig 2
+ - Presentasjon
+   - Torsdag 21.02.2019
+   - Kristian snakker
 - Neste iterasjon
- - Refaktorerig i RoboRally.java
-- Retroperspektiv for innlevering oblig 2
+ - Få informasjon fra brettet
+ - Nytt møte
+ - Hva flytter seg først samlebånd/laser?
+   - Daniel finner ut
+- Neste møte
+ - Tentativt 17.02.2019 søndag 15:00
