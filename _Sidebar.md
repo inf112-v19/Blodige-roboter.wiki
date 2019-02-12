@@ -6,6 +6,7 @@
     * [02 02 2019](./Meeting-notes_02-02-2019)
     * [05 02 2019](./Meeting-notes_05-02-2019)
     * [12 02 2019](./Meeting-notes_12-02-2019)
+    * [17 02 2019](./Meeting-notes_17-02-2019)
   * Other
     * [Run with IntelliJ](./Other_Run-with-IntelliJ)
 
