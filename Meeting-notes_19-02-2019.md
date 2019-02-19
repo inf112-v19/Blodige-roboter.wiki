@@ -18,3 +18,5 @@ Neste møte
 * Fikse wiki 
 
 * Refaktorere headless, lage ett globalt headless flagg 
+
+* Oblig som skal inn neste uke??? 
