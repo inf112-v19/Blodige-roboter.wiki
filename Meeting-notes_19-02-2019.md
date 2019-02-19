@@ -1,6 +1,7 @@
 # Agenda
 ## Standup
 
+* Kristian
 * Daniel
 * Rikke
 * Rune
