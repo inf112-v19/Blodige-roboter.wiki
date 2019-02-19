@@ -1,0 +1,1 @@
+After you make a new playerhandler, you need to generate the players with generatePlayers()
