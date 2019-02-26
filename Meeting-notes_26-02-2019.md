@@ -12,7 +12,7 @@
     * Roboten dør
     * Alle tester mockito
   * Rune
-    * Gjorde ferdig enum
+    * Gjorde ferdig enum for TileTypes
     * Ikke noe annet
     * Oppdatere backuppoints ikke startet
   * Rikke
