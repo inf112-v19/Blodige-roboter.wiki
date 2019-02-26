@@ -1,4 +1,4 @@
-# Agenda
+# Meetingnotes
 
 * Standup
   * Daniel
@@ -29,5 +29,10 @@
   * Alle skal bruke det
   * Elg passer på at alle klarer å installere det.
 * Oblig
+  * Vi har skrevet en del men noe mangler
+  * Rikke har hovedansvar for innlevering
 * Neste møte
+  * 05.03 gruppetime
 * Oblig 1 resultat
+  * Gjort det bra, små forbedringer på flere steder
+  * Venter på å få utlevert for å lese igjennom selv
