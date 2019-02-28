@@ -1,6 +1,6 @@
 # Save Actions
 
-[Save Actions](https://plugins.jetbrains.com/plugin/7642-save-actions) is an plugin for JetBrains IDEs that does various tasks when saving.
+[Save Actions](https://plugins.jetbrains.com/plugin/7642-save-actions) is an plugin for JetBrains IDEs that does various tasks when saving. We use it to auto reformat so our code always looks good.
 
 ## Install
 
