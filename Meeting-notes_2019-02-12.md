@@ -1,4 +1,4 @@
-# Agenda
+# Meeting notes
 
 12.02.2019
 - wannabe "standup"

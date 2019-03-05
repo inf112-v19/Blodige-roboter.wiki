@@ -1,4 +1,4 @@
-# Agenda
+# Meeting notes
 
 - Standup
   - Daniel
