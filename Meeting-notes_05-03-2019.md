@@ -18,7 +18,7 @@
     - Fikse litt småfiks
   - Rune
     - Gjort ferdig testene
-    - Player registrerer hvilken flagg det er på den
+    - Player registrerer hvilket flagg den er på/flagg som er neste.
     - Blir ferdig med backup i dag, gir beskjed om ikke.
 - Mer kundemøter for daniel kommer i følge Siv
 - Oblig
