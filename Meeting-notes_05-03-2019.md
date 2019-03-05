@@ -1,10 +1,26 @@
-# Agenda
+# Meeting notes
 
 - Standup
   - Kristian
+    - Må rename notater
+    - Se #70
+    - Fullføre obligvidere
+    - Se på mergeproblemer hos Daniel
   - Elg
   - Rikke
+    - se #69
+    - Skrevet kontroll beskrivelse
   - Daniel
+    - Litt i gjen på gameround
+    - Fortsatt problemer UI
+    - Tar et valg på å tilrettelag
+    - Klarte ikke å merge Kristians arbeid
+    - Fikse litt småfiks
   - Rune
+    - Gjort ferdig testene
+    - Player registrerer hvilken flagg det er på den
+    - Blir ferdig med backup i dag, gir beskjed om ikke.
+- Mer kundemøter for daniel kommer i følge Siv
 - Oblig
 - Neste møte
+  - 12.03.2019
