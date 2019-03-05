@@ -3,6 +3,7 @@
     * [TiledMap](./Specification_TiledMap)
     * [Assets Folder Structure](./Specification_Assets-Folder-Structure)
     * [PlayerHandler](./Specification_PlayerHandler)
+    * [Instructions](./Specification_Instructions)
   * Meeting notes
     * [02 02 2019](./Meeting-notes_02-02-2019)
     * [05 02 2019](./Meeting-notes_05-02-2019)
