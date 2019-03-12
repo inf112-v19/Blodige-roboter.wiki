@@ -1,6 +1,32 @@
 # Agenda
 
 - Stand up
+  - Rikke
+    - Reviewet Kristian
+    - Fikset problemer i egen
+    - Renskrevet obligen
+  - Rune
+    - Skrev backup issue
+  - Elg
+    - Passet på utenfor kortet
+    - FIkk ikke love å gjøre
+  - Daniel
+    - Fikset gameround logic
+    - Fikset maven
+    - Reviewet
+  - Kristian
+    - Ferdig med refaktor
 - Retrosperspektiv
+  - Litt stressende på torsdag
+  - Vi må bli klarerer før
+  - Project board per iterasjon fungerer bra
 - Neste iterasjon
-- Meste møte
+  - Øke testdekning
+  - Fikse teknisk gjeld
+  - Elg setter opp pr checks
+  - Vi bruker wip pull requests
+  - Vi har skrevet acceptance criteria i alle issues for denne iterasjonen.
+  - Vi kaller denne iterasjonen 3.5 siden da følger iterasjonsnummerene obligene
+  - [Iteration 3.5](https://github.com/inf112-v19/Blodige-roboter/milestone/4)
+- Neste møte
+  - 19.03.2019
