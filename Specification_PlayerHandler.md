@@ -1,1 +1,1 @@
-After you make a new playerhandler, you need to generate the players with generatePlayers()
+After you make a new playerhandler, if you want the players on the map: the entities from the PlayerClass should be added to the map by tiledMapHandler.addEntity
