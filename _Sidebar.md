@@ -7,6 +7,7 @@
     * [Soundplayer](./Specification_Soundplayer)
   * Other
     * [Run with IntelliJ](./Other_Run-with-IntelliJ)
+    * [Licensing](./Other_Licensing)
     * [Save Actions](./Other_Save-Actions)
   * Meeting notes
     * [2019 02 02](./Meeting-notes_2019-02-02)
