@@ -4,6 +4,7 @@
     * [Assets Folder Structure](./Specification_Assets-Folder-Structure)
     * [Instructions](./Specification_Instructions)
     * [PlayerHandler](./Specification_PlayerHandler)
+    * [Soundplayer](./Specification_Soundplayer)
   * Other
     * [Run with IntelliJ](./Other_Run-with-IntelliJ)
     * [Save Actions](./Other_Save-Actions)
