@@ -1,15 +1,40 @@
-# Agenda
+# Meeting Agenda
 
 - Standup
   - Rikke
+    - har fikset fall i hull
+    - Hjulpet daniel
+    - Laget kart 
+    - Og gjort tilrette for testing
+    - Testet, vegger hull og conveyor
   - Kristian
+    - Laget soundPlayer
+    - Skrevet licensing i Wiki
     - #102
   - Elg
+    - Viste status på flag
+    - Farge på roboter
+    - Testet Rune
   - Daniel
-    - Forklare testmaps
+    - Fikset på TileMap
+    - Endret map
+    - I forholdtil testmaps et map per test
+    - Vi lar Player strukturen være som den er i pr
   - Rune
+    - Skrevet manuell test
+    - Laget santizie av backupPlayer
+    - Lager en spiller utenfor kartet
+    - To string for klassene i #60
 - Skal vi ned til et project board med backlog, todo, in progress, waiting pull review, accepted pull review og done?
+  - Dette gjør vi
+  - Kristian fikser
 - Hvordan funker conveyor belts på 'kanten' (Rikke forklarer hva hun mener)
+  - Den går dobbelt stopper frem
 - Codacy gjør sjekker vi er uenige med, codacy (ansvarlig? kan alle ha rettigheter på en codacy repo?)
+  - Prøver dette
 - Retroperspektiv
+  - Vi innså at vi ventet på hvearandre og nå er det mer effektiv da reviewer merger pr's for at ting skal gå fortere
+- Merge etter prs
+  - Den som godkjenner review merger
 - Neste møte
+  - Torsdag 12.00 på lesesalen
