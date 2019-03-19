@@ -1,4 +1,4 @@
-# Meeting Agenda
+# Meeting notes
 
 - Standup
   - Rikke
