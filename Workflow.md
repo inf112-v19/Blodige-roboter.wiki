@@ -9,7 +9,7 @@ For example a fictitious issue number 23 with the title "kill ze bugs" has the b
 
 ## Pull review
 
-When doing a pull review, the reviewer should make sure all code runs as expected, all tests are green including manual tests and that the branch to be pulled is not behind master.
+When doing a pull review, the reviewer should make sure all code runs as expected, all tests are green including manual tests and that the branch to be pulled is not behind master. When the pull request is approved the reviewer will merge.
 
 # Issues
 There exist two issue template, one standard and one for bug reports. They only exist for guidance. An issue that is in progress should have: 1 developer and 1 tester. Only issues that have a feature-tag or an epic-tag (or is a demanding bug) should be added to iterations, this is to not give a false perspective of how finished we are with the iteration.
