@@ -1,5 +1,6 @@
 # Agenda
 
 - Standup
-- Oblig?
+- Akseptansekriterier #19
+- Oblig
 - Neste møte
