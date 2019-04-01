@@ -4,7 +4,7 @@
   - Rikke
     - har fikset fall i hull
     - Hjulpet daniel
-    - Laget kart 
+    - Laget kart
     - Og gjort tilrette for testing
     - Testet, vegger hull og conveyor
   - Kristian

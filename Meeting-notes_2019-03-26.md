@@ -1,20 +1,20 @@
 # Agenda
 
 - Standup
-    - Rune
-      - Jobbet med power down funksjon
-      - Hvordan skjule kort
-        - Elg: Dette er en isVisible
-    - Elg
-      - Jobbet med rework av mapInteractOnUser
-      - Hele etter runden, men backUp skal skje etter vær fase
-      - Nesten ferdig, må forklare litt og bruke tid på at alle er på samme side
-    - Rikke
-      - Har ikke gjort noe
-      - Jobbet med å få merget.
-    - Kristian
-      - Har ikke gjort noe
-      - Reviewet Rikke
+  - Rune
+    - Jobbet med power down funksjon
+    - Hvordan skjule kort
+      - Elg: Dette er en isVisible
+  - Elg
+    - Jobbet med rework av mapInteractOnUser
+    - Hele etter runden, men backUp skal skje etter vær fase
+    - Nesten ferdig, må forklare litt og bruke tid på at alle er på samme side
+  - Rikke
+    - Har ikke gjort noe
+    - Jobbet med å få merget.
+  - Kristian
+    - Har ikke gjort noe
+    - Reviewet Rikke
 - Akseptansekriterier #19
   - Lasere skal ta en damage på robot hvis de treffer en robot. Lasere skytes først fra gitte posisijoner på mapet så fra roboter. Blir stoppet av roboter og vegger. Burde vise grafisk at de skytes(bli røde).
 - Oblig
@@ -33,6 +33,6 @@
 - Elg vil bli reviewet
   - Rikke ordner dette i kveld
 - Vi er klare til torsdag 14.00 med pull review. Skal være merget til torsdag 23:59.
-- Kristian lager et ordentlig fint 
+- Kristian lager et ordentlig fint
 - Neste møte
   - Neste tirsdag 02.04.2019
