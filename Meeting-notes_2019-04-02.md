@@ -1,9 +1,50 @@
 # Agenda
 
 - Standup
-- Neste møte
-
-- Gå igjennom issues, fjerne de som er gjort / ikke relevante lenger for eksempel #84 og kanskje #22?
+  - Rikke
+    - Begynte med conveyor
+    - WillCollide  med bugs
+    - SKrevet tester og fikset bugger
+  - Kristian
+    - Laget laser
+    - Litt vekk fra tile opplegg
+    - Laget klassediagram
+  - Elg
+    - Satt opp TileApi
+    - Fikse ghost tiles
+    - Man må oppdatere mapp'et
+  - Daniel
+    - Testet litt
+    - Reviewet litt
+    - Vært på kundemåte
+    - Kompetanseheving
+  - Rune
+    - Jobbet med power-down
+    - Ser positivt på veien vider
+- Retroperspektiv for oblig
+  - Flinkere å informere alle på gruppen hva som skjer
 - Oppdatere readme
+  - Her burde vi fulgt mer med og fikset opp
 - Referat kundemøte
-- Ny iterasjon 4.5
+  - Ligger på wiki under workflow / question for customer
+- Roadmap
+  - Iterasjon 5.1
+    - Samlebånd rotasjon
+    - Power down
+    - Komme ajour
+  - Iterasjon 5.2
+    - Startskjerm og sluttskjerm
+    - Kartbytte
+    - Multiplayer
+  - Iterasjon 5.3
+    - //Options kort
+    - AI - random
+  - Iterasjon 5.4
+    - Resten, testing?
+- Gå igjennom issues, fjerne de som er gjort / ikke relevante lenger for eksempel #84 og kanskje #22?
+  - gjort
+- Nye iterasjoner 5.1, 5.2, 5.3, 5.4
+- Akkseptansekriterier
+  - Gjort
+- Neste møte
+  - 9.04.2019 10:15
