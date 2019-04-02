@@ -5,7 +5,7 @@ In this document the questions and answers for the customer should be placed.
 - Is it important to support being able to place flags on the map
 - Is it important to support adding together maps?
 
-# Refereat
+# Referat
 * Ikke mvp å plassere flagg, men kjekt å ha
 * Lan, skal legge ut et kjekt dependency på kunngjøring, finnes sikkert dependency for internett og
 
