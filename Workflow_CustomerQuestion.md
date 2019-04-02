@@ -14,8 +14,6 @@ In this document the questions and answers for the customer should be placed.
 
 * Greit å ikke sette sammen brett, så lenge vi lager ferdige sammensatte brett, men er en "Nice to have"
 
-* Hvis man kommer inn igjen i spillet etter totalt død, så må man komme tilbake med to skade
-
 * Angående timer på valg av kort til spillere, låse andre spillere som har valgt allerede.
 
 * Options kort er "Nice to have", fordi det går an å spille uten
