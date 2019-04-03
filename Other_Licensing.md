@@ -5,7 +5,7 @@
 The tileset is retrieved from [yeoldewebsiteknight](http://www.yeoldewebsiteknight.co.uk/roborally/tutorial.html). We have been in contact with the creator and while he does not own the rights to the tiles he has given us permission to use these files and store them on github for this project.
 
 Robot tile:
-Created with [LogoMakr](logomakr.com/2taEwF): Created my free logo at [LogoMakr](LogoMakr.com)
+Created my free logo at [LogoMakr](logomakr.com/2taEwF)
 
 ## Sounds
 
