@@ -12,3 +12,7 @@
 - iterasjon 5.2
   - Dele ut ansvar
   - Akseptansekriterier
+- iterasjon 5.3
+  - Dele ut ansvar
+  - Akseptansekriterier
+
