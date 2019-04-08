@@ -10,3 +10,6 @@
 - iterasjon 5.2
   - Dele ut ansvar
   - Akseptansekriterier
+
+- Daniel:
+Jeg kommer ikke på møtet, men tenker å gjøre #15 i løpet av uka
