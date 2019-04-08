@@ -15,4 +15,5 @@
 - iterasjon 5.3
   - Dele ut ansvar
   - Akseptansekriterier
+- Skal roboten dø to ganger om den flytter ut av brettet med to skritt?
 
