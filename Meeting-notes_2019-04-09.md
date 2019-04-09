@@ -1,19 +1,31 @@
-# Agenda
+# Møtenotater
 
 - Standup
   - Rune
+    - Ble ferdig med powerdown
+    - Sett på å øage tester
   - Elg
+    - Skrevet manuelle tester
+    - Skrevet bedre action phase
   - Daniel
-      - Jeg kommer ikke på møtet, men tenker å gjøre #15 i løpet av uka
-
+    - Jeg kommer ikke på møtet, men tenker å gjøre #15 i løpet av uka
+    - Dette funker
   - Kristian
+    - Fikset sound
+    - Fikset rotasjon på conveyors
   - Rikke
+    - Funnet bakgrunnsmusikk med lisens
+    - Fikset texture på kortene
+- Skal roboten dø to ganger om den flytter ut av brettet med to skritt?
+  - Dette fikser vi med en refaktorering i robots move
 - Retroperspektiv iterasjon 5.1, må vi flytte over noe?
+  - Vi gjør dette ferdig men flytter ikke nødvendigvis over
 - iterasjon 5.2
   - Dele ut ansvar
   - Akseptansekriterier
 - iterasjon 5.3
   - Dele ut ansvar
+    - Vi lar disse være opp til fordelingen oss mellom etter en uke, da vi ikke vet hvem vi skal gi dem til.
   - Akseptansekriterier
-- Skal roboten dø to ganger om den flytter ut av brettet med to skritt?
-
+- Neste møte
+  - Slack møte 20:00 16. april 2019
