@@ -23,3 +23,7 @@ All sounds in the game are from [SoundBible](soundbible.com)
 | robotUpdatesBackup | [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/) | [Cartoon computer sound](http://soundbible.com/2135-Cartoon-Computer.html) | Daniel Simon | :heavy_check_mark: |
 | shootLaser | [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/) | [Laser sound](http://soundbible.com/1087-Laser.html) | Mike Koenig | |
 | Winner | [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/) | [Winning Triumpal Fanfare Sound](http://soundbible.com/1823-Winning-Triumphal-Fanfare.html) | John Stracke | |
+
+## Background music
+
+We are using the soundtrack **Infoscape** from Soundimage.org. In order to use this music legally we will credit the artist (Eric Matyas) in the credits screen of our game.
