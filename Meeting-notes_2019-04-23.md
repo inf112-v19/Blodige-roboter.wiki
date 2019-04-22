@@ -12,4 +12,6 @@
 winner touches the last flag, or play can continue to determine runners-up."
 * Skal vi avslutte med en gang noen vinner, eller fortsette?
 
+* Se på tilbakemelding på oblig 4
+
 * Oblig 5
