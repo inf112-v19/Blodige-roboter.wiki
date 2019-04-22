@@ -11,3 +11,5 @@
 "The winner is the first player to touch all the flags in order. The game can end as soon as the
 winner touches the last flag, or play can continue to determine runners-up."
 * Skal vi avslutte med en gang noen vinner, eller fortsette?
+
+* Oblig 5
