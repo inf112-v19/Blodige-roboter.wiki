@@ -2,11 +2,17 @@
 
 - Standup
   - Elg
-  - Kristian
+    - Fikset kode
+    - Funnet problemer og løst problemer
+    - Fikset bug
   - Rikke
+    - Fortsatt med endgame og screens
+    - Implementert
   - Rune
+    - Rakk ikke møtet
   - Daniel
-- Status på multiplayer
-  
-- Neste møte
-  - 30.07.2019?
+    - Bugfixes endgame
+  - Kristian
+    - Fikset multiplayer
+- Nye arbeidsoppgaver for UI
+  - I forhold til multiplayer
