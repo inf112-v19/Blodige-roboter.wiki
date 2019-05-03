@@ -1,21 +1,5 @@
 # Overview map
 
-```
-assets--\
-        |
-        +--maps---\
-        |         |
-        |         +--<*.tmx files>
-        |
-        +--art----\
-        |         |
-        |         +--<all tile/entity art>
-        |
-        +--player_tileset.tsx
-        |
-        \--tiles_tileset.tsx
-```
-
 ## Maps
 
 For detailed map information see [wiki page on maps](https://github.com/inf112-v19/Blodige-roboter/wiki/Specification_TiledMap)
