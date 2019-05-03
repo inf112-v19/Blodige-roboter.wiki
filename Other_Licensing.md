@@ -15,7 +15,6 @@ All sounds in the game are from [SoundBible](soundbible.com)
 |:---:|:---:|:---:|:---:|:---:|
 | Conveyor | [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/) | [Machine sound sound](http://soundbible.com/1668-Machine-Sound.html) | Marianne Gagnon | |
 | Flag | [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/) | [1 person cheering](http://soundbible.com/2103-1-Person-Cheering.html) | Jett Rifkin | |
-| getOptionCard | [Noncommercial 3.0](https://creativecommons.org/licenses/by-nc/3.0/) | [Power Up Ray Sound](http://soundbible.com/1636-Power-Up-Ray.html) | Mike Koenig  | |
 | Pusher | [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/) | [Small electrical motor](http://soundbible.com/1427-Small-Electrical-Motor.html) | Smoothie | |
 | robotFalling | [Sampling Plus 1.0](https://creativecommons.org/licenses/sampling+/1.0/) | [Bomb sound](http://soundbible.com/763-Bomb.html) | jobro  | :heavy_check_mark: |
 | robotMoving | [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/) |[Sci Fi Robot Sound](http://soundbible.com/756-Sci-Fi-Robot.html) | Mike Koenig | |
